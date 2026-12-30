@@ -10,8 +10,11 @@ The website for **The Sabr Space** ([sabrspace.in](https://sabrspace.in), Instag
 | `thank-you.html` | The page shown after an order is sent |
 | `assets/` | Logos (SVG) |
 | `img/doodles.svg`, `img/jar3d.js` | Background doodles and the 3D jar script |
+| `img/hero/k/`, `img/hero/z/`, `img/hero/zp/` | The opening scroll film: 236 + 112 frames for computers, 38 for phones |
+| `img/hero/z_ink.webp`, `img/hero/z_poster.webp` | The film's ink layer and first frame |
+| `img/*.jpg`, `img/*.webp` | Every photo on the site: the jar, reels, shop and posts |
 
-The photos and the opening-scroll film (`img/*.jpg`, `img/*.webp`, `img/hero/`, about 128 MB) are not in this repository yet. They will be added in a later upload, so the page shows without pictures until then.
+Everything the live site uses is here: 496 files, about 123 MB. Open `index.html` through a web server (below), not by double-clicking it, so the opening film can load its frames.
 
 ## Run it locally
 
